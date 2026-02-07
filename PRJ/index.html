@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Fan Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    
+    <img src="sk.jpg" alt="Sivakarthikeyan" class="hero-img">
+
+    <h2>Are you a Sivakarthikeyan fan? 😎</h2>
+
+    <div class="buttons">
+      <button id="yes">YES</button>
+      <button id="no">NO</button>
+    </div>
+
+    <h1 id="result"></h1>
+
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yes");
+    const noBtn = document.getElementById("no");
+    const result = document.getElementById("result");
+
+    yesBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 250;
+      const y = Math.random() * 120;
+      yesBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    noBtn.addEventListener("click", () => {
+      result.innerText = "😂 Welcome to Dhanush Fan Club 🔥";
+    });
+  </script>
+
+</body>
+</html>
